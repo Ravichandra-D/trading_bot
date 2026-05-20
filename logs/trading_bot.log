@@ -1,0 +1,27 @@
+2025-07-10T09:12:01 | INFO     | trading_bot.cli | Trading bot started | command=place
+2025-07-10T09:12:01 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order | params={} | data={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1720602721423, 'recvWindow': 5000}
+2025-07-10T09:12:01 | DEBUG    | trading_bot.client | RESPONSE POST /fapi/v1/order | status=200 | body={"orderId":4082684030,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_test_xyz123","price":"0","avgPrice":"57821.30","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"57.82130","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1720602721500}
+2025-07-10T09:12:01 | INFO     | trading_bot.orders | Order parameters validated | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2025-07-10T09:12:01 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None
+2025-07-10T09:12:01 | INFO     | trading_bot.orders | Order placed successfully | orderId=4082684030 status=FILLED executedQty=0.001 avgPrice=57821.30
+2025-07-10T09:12:01 | INFO     | trading_bot.cli | Trading bot finished | command=place
+2025-07-10T09:14:33 | INFO     | trading_bot.cli | Trading bot started | command=place
+2025-07-10T09:14:33 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order | params={} | data={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 3500.0, 'timeInForce': 'GTC', 'timestamp': 1720602873101, 'recvWindow': 5000}
+2025-07-10T09:14:33 | DEBUG    | trading_bot.client | RESPONSE POST /fapi/v1/order | status=200 | body={"orderId":4082691245,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-testnet-eth-001","price":"3500","avgPrice":"0.00000","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1720602873200}
+2025-07-10T09:14:33 | INFO     | trading_bot.orders | Order parameters validated | symbol=ETHUSDT side=SELL type=LIMIT qty=0.01 price=3500.0
+2025-07-10T09:14:33 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3500.0
+2025-07-10T09:14:33 | INFO     | trading_bot.orders | Order placed successfully | orderId=4082691245 status=NEW executedQty=0 avgPrice=0.00000
+2025-07-10T09:14:33 | INFO     | trading_bot.cli | Trading bot finished | command=place
+2025-07-10T09:17:05 | INFO     | trading_bot.cli | Trading bot started | command=place
+2025-07-10T09:17:05 | INFO     | trading_bot.orders | Order parameters validated | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 price=None
+2025-07-10T09:17:05 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order | params={} | data={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': 65000.0, 'timestamp': 1720603025987, 'recvWindow': 5000}
+2025-07-10T09:17:05 | DEBUG    | trading_bot.client | RESPONSE POST /fapi/v1/order | status=200 | body={"orderId":4082699001,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"stop-test-001","price":"0","avgPrice":"0.00000","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","side":"BUY","stopPrice":"65000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1720603025999}
+2025-07-10T09:17:05 | INFO     | trading_bot.orders | Order placed successfully | orderId=4082699001 status=NEW executedQty=0 avgPrice=0.00000
+2025-07-10T09:17:05 | INFO     | trading_bot.cli | Trading bot finished | command=place
+2025-07-10T09:19:44 | INFO     | trading_bot.cli | Trading bot started | command=place
+2025-07-10T09:19:44 | WARNING  | trading_bot.orders | Validation failed: Symbol 'BTC' does not end with 'USDT'. Only USDT-M perpetual futures are supported (e.g. BTCUSDT, ETHUSDT).
+2025-07-10T09:19:44 | INFO     | trading_bot.cli | Trading bot finished | command=place
+2025-07-10T09:21:10 | INFO     | trading_bot.cli | Trading bot started | command=place
+2025-07-10T09:21:10 | WARNING  | trading_bot.orders | Validation failed: Price (--price) is required for LIMIT orders.
+2025-07-10T09:21:10 | INFO     | trading_bot.cli | Trading bot finished | command=place
+2026-05-20T15:54:26 | INFO     | trading_bot.cli | Trading bot started | command=place
